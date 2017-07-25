@@ -618,7 +618,6 @@ static char *_constructIvarInfos(Class cls, _mcc_ivar_list_t *ivar_list) {
 ------
 
 [^1]: [Objective-C类成员变量深度剖析][4]
-
 [^2]: [Type Encodings, Apple][5]
 
 ------
