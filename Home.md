@@ -1,1 +1,1 @@
-[oc如何通过runtime修改成员变量的内存修饰符](https://github.com/dechaos/demos/wiki/oc%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87runtime%E4%BF%AE%E6%94%B9%E6%88%90%E5%91%98%E5%8F%98%E9%87%8F%E7%9A%84%E5%86%85%E5%AD%98%E4%BF%AE%E9%A5%B0%E7%AC%A6)
+[ObjC如何通过runtime修改Ivar的内存管理方式](https://github.com/dechaos/demos/wiki/oc%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87runtime%E4%BF%AE%E6%94%B9%E6%88%90%E5%91%98%E5%8F%98%E9%87%8F%E7%9A%84%E5%86%85%E5%AD%98%E4%BF%AE%E9%A5%B0%E7%AC%A6)
